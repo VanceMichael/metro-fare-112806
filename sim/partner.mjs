@@ -47,6 +47,9 @@ export function createPartner(contract) {
   const requests = []
   return createServer(async (req, res) => {
     const path = new URL(req.url, 'http://localhost').pathname
+    if (req.method === 'GET' && path === '/health') {
+      return respond(res, 200, { ok: true })
+    }
     if (req.method === 'GET' && path === '/__simulation/requests') {
       return respond(res, 200, { requests })
     }

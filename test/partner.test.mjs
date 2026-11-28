@@ -13,6 +13,9 @@ test('本地对接方按独立路径重放实际接口响应', async t => {
   await once(server, 'listening')
   t.after(() => new Promise(resolve => server.close(resolve)))
   const base = 'http://127.0.0.1:' + server.address().port
+  const ready = await fetch(base + '/health')
+  assert.equal(ready.status, 200)
+  assert.deepEqual(await ready.json(), { ok: true })
   const calls = []
 
   for (const route of routes) {
