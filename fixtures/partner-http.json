@@ -1,0 +1,73 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/refunds",
+      "request": {
+        "claimId": "RF1",
+        "paymentRef": "PAY02",
+        "fen": 100
+      },
+      "responses": [
+        [
+          202,
+          {
+            "ref": "R4",
+            "state": "queued"
+          }
+        ],
+        [
+          200,
+          {
+            "ref": "R4",
+            "state": "queued"
+          }
+        ]
+      ],
+      "notes": "同一 claimId 表示同一笔请求，不因重送产生第二笔。退款完成以渠道状态查询为准。"
+    },
+    {
+      "method": "GET",
+      "path": "/refunds/R4",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "state": "queued"
+          }
+        ],
+        [
+          200,
+          {
+            "state": "paid",
+            "fen": 100
+          }
+        ]
+      ],
+      "notes": "queued 无法证明款项已退。"
+    },
+    {
+      "method": "GET",
+      "path": "/shares/A-D2",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "batch": "A-D2",
+            "closed": true,
+            "lines": [
+              {
+                "paymentRef": "PAY02",
+                "aFen": 350,
+                "bFen": 260
+              }
+            ]
+          }
+        ]
+      ],
+      "notes": "closed 账批的原分成只读。"
+    }
+  ]
+}

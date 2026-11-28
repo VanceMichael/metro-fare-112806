@@ -1,0 +1,42 @@
+[
+  {
+    "gate": "A2",
+    "seq": 41,
+    "token": "TR4",
+    "station": "M11",
+    "direction": "in",
+    "at": "2026-12-02T08:02:00+08:00"
+  },
+  {
+    "gate": "A3",
+    "seq": 56,
+    "token": "TR4",
+    "station": "M14",
+    "direction": "out",
+    "at": "2026-12-02T08:37:00+08:00"
+  },
+  {
+    "gate": "B2",
+    "seq": 41,
+    "token": "TR4",
+    "station": "R02",
+    "direction": "in",
+    "at": "2026-12-02T09:02:00+08:00"
+  },
+  {
+    "gate": "B8",
+    "seq": 13,
+    "token": "TR4",
+    "station": "R06",
+    "direction": "out",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  {
+    "gate": "B9",
+    "seq": 14,
+    "token": "TR4",
+    "station": "R02",
+    "direction": "in",
+    "at": "2026-12-02T09:12:00+08:00"
+  }
+]

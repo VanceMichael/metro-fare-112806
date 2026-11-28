@@ -1,0 +1,27 @@
+{
+  "since": "2026-12-01",
+  "tz": "Asia/Shanghai",
+  "gateOwner": {
+    "M11": "A",
+    "M14": "A",
+    "R02": "B",
+    "R06": "B"
+  },
+  "singleFen": {
+    "A": 350,
+    "B": 260
+  },
+  "linkedFen": 510,
+  "linkedShareFen": {
+    "A": 310,
+    "B": 200
+  },
+  "pairs": [
+    {
+      "exit": "M14",
+      "entrance": "R02",
+      "maxMinutes": 18
+    }
+  ],
+  "semantics": "最高间隔含端点。普通行程指同运营方一组完整的入出站配对，单侧未配对显示待查。联程须双方各有完整普通行程。同一票号同时匹配多个完整行程时不可推测配对。"
+}
